@@ -1,0 +1,23 @@
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+*.log
+
+# --- IDE (PyCharm/IntelliJ) ---
+.idea/
+*.iml
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Reports / Artifacts ---
+reports/
+allure-results/
+allure-report/
+screenshots/
+downloads/
